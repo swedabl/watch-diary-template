@@ -1,0 +1,19 @@
+// Shared config for the watch diary PWA.
+// Copy this file to config.js and fill in your own values.
+// SUPABASE_KEY is the publishable/anon key -- safe to expose client-side,
+// access is restricted entirely by the table's Row Level Security policy.
+window.WATCH_DIARY_CONFIG = {
+  SUPABASE_URL: "<your project URL>",
+  SUPABASE_KEY: "<your anon/publishable key>",
+
+  watch: "<your watch's name>",                 // e.g. "Omega Seamaster 300"
+  movement: "<movement + accuracy spec>",       // e.g. "cal. 8800, spec -1/+5 sec/day"
+  specMin: -1,
+  specMax: 5,
+  banners: {
+    background: "<optional: watch's history/baseline note>",
+    experiment: "<optional: any resting-position experiment note>",
+    service: "<optional: last service note>",
+  },
+  serviceDate: "<YYYY-MM-DD, or omit this line entirely>",
+};
