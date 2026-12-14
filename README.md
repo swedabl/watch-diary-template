@@ -10,6 +10,14 @@ detection.
 No build step, no framework, no backend code to run — static HTML/CSS/JS
 plus a free [Supabase](https://supabase.com) project for storage.
 
+<p>
+  <img src="screenshots/dashboard.png" alt="Dashboard: stat cards, resting-position advisor, and drift chart" width="360" />
+  <img src="screenshots/add-checkin.png" alt="Log a check-in form" width="360" />
+</p>
+
+> Screenshots show a mocked-up "Demo Diver 300" running against synthetic
+> data — not a real watch or real check-in history.
+
 ## 1. Create your Supabase project
 
 1. Sign up free at supabase.com and create a new project.
